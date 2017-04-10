@@ -3,5 +3,4 @@ Environment
 
 Remarker
 + [[Comment Settings|Comment_Settings]]
-+ [[Logging Options|Logging_Options]]
 + [[Task Settings|Task_Settings]]
