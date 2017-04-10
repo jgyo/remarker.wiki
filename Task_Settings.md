@@ -1,0 +1,1 @@
+Use the settings dialog at Remarker/Task Settings in the Options window to change the way Remarker handles tasks.
