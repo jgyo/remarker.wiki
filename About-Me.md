@@ -1,0 +1,3 @@
+**Gil Yoder** is the programmer and project owner of **Remarker**, one of several open source projects he maintains at GitHub. You can find other programs he is working on his [profile page](https://github.com/jgyo).
+
+As project owner Gil writes the code that implements **Remarker**, updates it, commits it to the repository, compiles the software, and maintains its presence on the [Visual Studio Gallery](https://marketplace.visualstudio.com/search?term=remarker&target=VS&category=All%20categories&vsVersion=&sortBy=Relevance).
